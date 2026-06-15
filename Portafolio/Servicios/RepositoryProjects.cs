@@ -13,27 +13,31 @@ namespace Portafolio.Servicios
             return new List<Proyecto> {
                 new Proyecto {
                     Titulo = "Sistemas de reclamos banco de la nacion - Internet - Intranet",
-                    Descripcion = "Proyecto de mitigacion vulneravilidades CSP e implementacion de funcionalidades en sistema legacy en ASP.NET Webforms" ,
+                    Descripcion = "Proyecto de mitigacion vulneravilidades CSP e implementacion de funcionalidades en sistema legacy en ASP.NET Webforms",
                     Link ="https://reclamos.bn.com.pe/SARE_inter/",
-                    ImgURL="https://www.bn.com.pe/img/logobn-compartir.png"
+                    ImgURL="https://www.bn.com.pe/img/logobn-compartir.png",
+                    Tecnologias = new List<string> { ".NET", "SQL Server", "Web Services", "Arquitectura de Capas" }
                 },
                 new Proyecto {
                     Titulo = "Proyecto del clasificador de papas",
-                    Descripcion = "Proyecto enfocado a clasificar papas defectuosas mediante segmentacion y entrenamiento de modelos de clasificacion usando un dataset publico " ,
+                    Descripcion = "Proyecto enfocado a clasificar papas defectuosas mediante segmentacion y entrenamiento de modelos de clasificacion usando un dataset publico",
                     Link ="https://github.com/Jun1el/Project-Grafica-Papa",
-                    ImgURL="https://storage.googleapis.com/kaggle-datasets-images/2110080/3505874/a436a8e7b5bd3fcc953462e9b2cce68e/dataset-cover.png?t=2023-08-21-13-35-34"
+                    ImgURL="https://storage.googleapis.com/kaggle-datasets-images/2110080/3505874/a436a8e7b5bd3fcc953462e9b2cce68e/dataset-cover.png?t=2023-08-21-13-35-34",
+                    Tecnologias = new List<string> { "Python", "Google Colab", "Hugging Face", "IA" }
                 },
                 new Proyecto {
                     Titulo = "Integración de métricas ágiles: Burn-Down y lead time con scripts personalizados",
-                    Descripcion = "El Proyecto está enfocado en desarrollar scripts personalizados para calcular metricas agiles como burn-down y lead time" ,
+                    Descripcion = "El Proyecto está enfocado en desarrollar scripts personalizados para calcular metricas agiles como burn-down y lead time",
                     Link ="https://github.com/JunalChowdhuryG/Grupo-2-Practica-Calificada-3",
-                    ImgURL="https://t2informatik.de/en/wp-content/uploads/sites/2/2024/01/burn-down-chart-smartpedia.jpg"
+                    ImgURL="https://t2informatik.de/en/wp-content/uploads/sites/2/2024/01/burn-down-chart-smartpedia.jpg",
+                    Tecnologias = new List<string> { "Metodologías Ágiles", "Python", "Shell .sh", "Git" }
                 },
                 new Proyecto {
                     Titulo = "WEB-FC - Portal de Quejas y Noticias",
-                    Descripcion = "Desarrollo web para la gestión de quejas y noticias de la Facultad de Ciencias de la Computación" ,
+                    Descripcion = "Desarrollo web para la gestión de quejas y noticias de la Facultad de Ciencias de la Computación",
                     Link ="https://web-fc.onrender.com/",
-                    ImgURL="https://fc.uni.edu.pe/wp-content/uploads/2021/05/imagen-defecto-min.jpg"
+                    ImgURL="https://fc.uni.edu.pe/wp-content/uploads/2021/05/imagen-defecto-min.jpg",
+                    Tecnologias = new List<string> { ".NET", "C#", "Resend", "Supabase", "PostgreSQL", "MVC N-Tier", "Docker", "Render" }
                 },
             };
         }

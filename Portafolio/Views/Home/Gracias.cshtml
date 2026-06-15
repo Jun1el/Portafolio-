@@ -1,9 +1,17 @@
 ﻿@{
-	ViewData["Title"] = "Gracias";
+	ViewData["Title"] = "Mensaje Enviado - Andres La Torre";
+	ViewData["MetaDescription"] = "Tu mensaje fue enviado exitosamente a Andres La Torre.";
 }
-<h1 class="text-white-50">¡Gracias por tu mensaje!</h1>
-<p class="text-white-50">Tu mensaje ha sido enviado exitosamente. Nos pondremos en contacto contigo lo antes posible.</p>
 
-<div >
-	<a asp-controller="Home" asp-action="Index" class="btn btn-primary">Volver al inicio</a>
-</div>
+<section class="gracias-section">
+	<div class="gracias-card">
+		<div class="gracias-icon">
+			<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+			</svg>
+		</div>
+		<h1 class="gracias-title">Mensaje enviado</h1>
+		<p class="gracias-text">Tu mensaje ha sido enviado exitosamente. Me pondré en contacto contigo lo antes posible.</p>
+		<a asp-controller="Home" asp-action="Index" class="btn-premium">Volver al inicio</a>
+	</div>
+</section>

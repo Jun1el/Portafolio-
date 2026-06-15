@@ -1,12 +1,32 @@
 ﻿
 @{
-	ViewData["Title"] = "Home Page";
+	ViewData["Title"] = "Andres La Torre - Desarrollador .NET Junior";
+	ViewData["MetaDescription"] = "Portafolio de Andres La Torre, desarrollador .NET Junior especializado en ASP.NET Core, C#, Entity Framework y SQL Server. Universidad Nacional de Ingeniería, Perú.";
 }
+
+<script type="application/ld+json">
+{
+	"@@context": "https://schema.org",
+	"@@type": "Person",
+	"name": "Andres La Torre",
+	"jobTitle": "Desarrollador de Software Junior",
+	"url": "https://andres-latorre.onrender.com",
+	"sameAs": [
+		"https://github.com/Jun1el",
+		"https://www.linkedin.com/in/andres-la-torre-vasquez-848a43286/"
+	],
+	"alumniOf": {
+		"@@type": "CollegeOrUniversity",
+		"name": "Universidad Nacional de Ingeniería"
+	},
+	"knowsAbout": ["C#", "ASP.NET Core", "Entity Framework", "SQL Server", ".NET", "Docker"]
+}
+</script>
 
 <partial name="_Presentacion" model="Model" />
 
 <partial name="_Habilidades" model="Model" />
 
-<div class="home-cta">
+<div class="home-cta reveal reveal-delay-2">
 	<a asp-controller="Home" asp-action="Proyectos" class="btn-premium">Ver todos los proyectos</a>
 </div>

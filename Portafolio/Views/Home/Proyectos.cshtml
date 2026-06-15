@@ -1,7 +1,8 @@
 @model IEnumerable<Portafolio.Models.Proyecto>
 
 @{
-	ViewData["Title"] = "Proyectos";
+	ViewData["Title"] = "Proyectos - Andres La Torre";
+	ViewData["MetaDescription"] = "Proyectos desarrollados por Andres La Torre usando .NET, ASP.NET Core, Entity Framework y más.";
 }
 
 <section class="proyectos-section">
@@ -25,6 +26,15 @@
 						<div class="proyecto-card__body">
 							<h3 class="proyecto-card__title">@proyecto.Titulo</h3>
 							<p class="proyecto-card__description">@proyecto.Descripcion</p>
+							@if (proyecto.Tecnologias != null && proyecto.Tecnologias.Any())
+							{
+								<div class="proyecto-card__techs">
+									@foreach (var tech in proyecto.Tecnologias)
+									{
+										<span class="proyecto-card__tech">@tech</span>
+									}
+								</div>
+							}
 							<a href="@proyecto.Link" class="proyecto-card__link" target="_blank" rel="noreferrer noopener">
 								Ver Proyecto
 								<svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">

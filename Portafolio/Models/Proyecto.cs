@@ -9,5 +9,7 @@
         public string ImgURL { get; set; }
 
         public string Link { get; set; }
+
+        public List<string> Tecnologias { get; set; } = new();
     }
 }
