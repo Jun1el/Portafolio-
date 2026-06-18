@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import Navbar from './Navbar';
 import Footer from './Footer';
+import FriendlySpirit from './FriendlySpirit';
 import { useTheme } from '../hooks/useTheme';
 
 export default function Layout() {
@@ -64,6 +65,8 @@ export default function Layout() {
       </div>
 
       <Footer />
+
+      <FriendlySpirit />
     </>
   );
 }
