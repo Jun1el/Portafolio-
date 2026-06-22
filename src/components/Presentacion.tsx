@@ -4,7 +4,7 @@ export default function Presentacion() {
       <div className="hero-card">
         <div className="hero-content">
           <span className="hero-badge">Disponible para proyectos</span>
-          <h1 className="hero-title">Soy Andres La Torre</h1>
+          <h1 className="hero-title">ANDRES LA TORRE</h1>
           <p className="hero-subtitle">
             Desarrollador de software Junior apasionado por la tecnología
             y el desarrollo de aplicaciones empresariales. Actualmente estudio en la

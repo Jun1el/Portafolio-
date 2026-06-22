@@ -32,7 +32,7 @@ export default function Habilidades() {
             <span className="skill-badge">CSS</span>
             <span className="skill-badge">JavaScript</span>
             <span className="skill-badge">Razor</span>
-            <span className="skill-badge">Boostrap</span>
+            <span className="skill-badge">Bootstrap</span>
           </div>
         </div>
         <div className="skill-card">

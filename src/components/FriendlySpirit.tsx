@@ -68,17 +68,17 @@ export default function FriendlySpirit({
       const theme = document.documentElement.getAttribute('data-theme');
       if (theme === 'light') {
         return {
-          body: 'rgba(118, 75, 162, 0.5)',
-          glow: '#764ba2',
-          particle: 'rgba(118, 75, 162, 0.4)',
+          body: 'rgba(179, 119, 255, 0.5)',
+          glow: '#B377FF',
+          particle: 'rgba(179, 119, 255, 0.4)',
           eyeWhite: 'rgba(255, 255, 255, 0.9)',
           pupil: '#1e293b',
         };
       }
       return {
-        body: 'rgba(102, 126, 234, 0.6)',
-        glow: '#667eea',
-        particle: 'rgba(102, 126, 234, 0.4)',
+        body: 'rgba(206, 183, 255, 0.6)',
+        glow: '#CEB7FF',
+        particle: 'rgba(126, 241, 246, 0.4)',
         eyeWhite: 'rgba(255, 255, 255, 0.9)',
         pupil: '#1e293b',
       };

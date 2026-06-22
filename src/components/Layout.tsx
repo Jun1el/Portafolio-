@@ -50,10 +50,9 @@ export default function Layout() {
 
   return (
     <>
-      <div className="wave-container">
-        <div className="wave"></div>
-        <div className="wave"></div>
-        <div className="wave"></div>
+      <div className="space-bg">
+        <div className="stars"></div>
+        <div className="nebula"></div>
       </div>
 
       <Navbar onThemeToggle={toggleTheme} />
